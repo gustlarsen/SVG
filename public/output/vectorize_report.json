@@ -1,0 +1,145 @@
+{
+  "generatedAt": "2026-12-14T19:20:56.372Z",
+  "engine": "VisionCortex VTracer via @neplex/vectorizer (Rust N-API)",
+  "jobs": [
+    {
+      "id": "master",
+      "title": "Master Ultra-Detail (2x Stacked Spline)",
+      "scale": 2,
+      "inputFile": "public/output/intermediates/02_supersampled_2x_mitchell.png",
+      "outputFile": "public/output/raw_svg/knight_master_raw.svg",
+      "elapsedMs": 35115,
+      "rawBytes": 8344737,
+      "rawPathCount": 13886,
+      "config": {
+        "colorMode": 0,
+        "hierarchical": 0,
+        "filterSpeckle": 6,
+        "colorPrecision": 8,
+        "layerDifference": 12,
+        "mode": 2,
+        "cornerThreshold": 55,
+        "lengthThreshold": 4.5,
+        "maxIterations": 10,
+        "spliceThreshold": 45,
+        "pathPrecision": 1
+      }
+    },
+    {
+      "id": "clean",
+      "title": "Clean Balanced Vector (2x Stacked Spline)",
+      "scale": 2,
+      "inputFile": "public/output/intermediates/02_supersampled_2x_mitchell.png",
+      "outputFile": "public/output/raw_svg/knight_clean_raw.svg",
+      "elapsedMs": 35406,
+      "rawBytes": 6395464,
+      "rawPathCount": 7783,
+      "config": {
+        "colorMode": 0,
+        "hierarchical": 0,
+        "filterSpeckle": 8,
+        "colorPrecision": 8,
+        "layerDifference": 16,
+        "mode": 2,
+        "cornerThreshold": 60,
+        "lengthThreshold": 5,
+        "maxIterations": 10,
+        "spliceThreshold": 45,
+        "pathPrecision": 1
+      }
+    },
+    {
+      "id": "transparent",
+      "title": "Transparent Isolated Cutout (2x Stacked Spline)",
+      "scale": 2,
+      "inputFile": "public/output/intermediates/03_transparent_cutout_2x.png",
+      "outputFile": "public/output/raw_svg/knight_transparent_raw.svg",
+      "elapsedMs": 34118,
+      "rawBytes": 6594740,
+      "rawPathCount": 8010,
+      "config": {
+        "colorMode": 0,
+        "hierarchical": 0,
+        "filterSpeckle": 8,
+        "colorPrecision": 8,
+        "layerDifference": 16,
+        "mode": 2,
+        "cornerThreshold": 60,
+        "lengthThreshold": 5,
+        "maxIterations": 10,
+        "spliceThreshold": 45,
+        "pathPrecision": 1,
+        "keyingThreshold": 0.2
+      }
+    },
+    {
+      "id": "baseline_1x_stacked_spline",
+      "title": "1x Native Stacked Spline (No Supersampling)",
+      "scale": 1,
+      "inputFile": "public/output/intermediates/01_bg_normalized_1x.png",
+      "outputFile": "public/output/raw_svg/bench_1x_spline.svg",
+      "elapsedMs": 5716,
+      "rawBytes": 3960606,
+      "rawPathCount": 7194,
+      "config": {
+        "colorMode": 0,
+        "hierarchical": 0,
+        "filterSpeckle": 4,
+        "colorPrecision": 8,
+        "layerDifference": 14,
+        "mode": 2,
+        "cornerThreshold": 60,
+        "lengthThreshold": 4,
+        "maxIterations": 10,
+        "spliceThreshold": 45,
+        "pathPrecision": 2
+      }
+    },
+    {
+      "id": "baseline_cutout_mode",
+      "title": "1x Non-Stacked Cutout Mode (ImageTracer-style)",
+      "scale": 1,
+      "inputFile": "public/output/intermediates/01_bg_normalized_1x.png",
+      "outputFile": "public/output/raw_svg/bench_cutout.svg",
+      "elapsedMs": 4784,
+      "rawBytes": 1653886,
+      "rawPathCount": 2704,
+      "config": {
+        "colorMode": 0,
+        "hierarchical": 1,
+        "filterSpeckle": 4,
+        "colorPrecision": 7,
+        "layerDifference": 14,
+        "mode": 2,
+        "cornerThreshold": 60,
+        "lengthThreshold": 4,
+        "maxIterations": 10,
+        "spliceThreshold": 45,
+        "pathPrecision": 2
+      }
+    },
+    {
+      "id": "baseline_polygon_mode",
+      "title": "1x Stacked Polygon Mode (No Bezier Fitting)",
+      "scale": 1,
+      "inputFile": "public/output/intermediates/01_bg_normalized_1x.png",
+      "outputFile": "public/output/raw_svg/bench_polygon.svg",
+      "elapsedMs": 4434,
+      "rawBytes": 1288458,
+      "rawPathCount": 7080,
+      "config": {
+        "colorMode": 0,
+        "hierarchical": 0,
+        "filterSpeckle": 4,
+        "colorPrecision": 7,
+        "layerDifference": 14,
+        "mode": 1,
+        "cornerThreshold": 60,
+        "lengthThreshold": 4,
+        "maxIterations": 10,
+        "spliceThreshold": 45,
+        "pathPrecision": 2
+      }
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "generatedAt": "2026-12-14T19:18:56.682Z",
+  "sourceDimensions": {
+    "width": 768,
+    "height": 1376
+  },
+  "supersampledDimensions": {
+    "width": 1536,
+    "height": 2752
+  },
+  "floodFill": {
+    "targetRgb": [
+      74,
+      74,
+      74
+    ],
+    "tolerancePerChannel": 9,
+    "connectivity": "4-connected border-seeded BFS",
+    "backdropPixelsCleaned": 568747,
+    "backdropCoveragePct": 53.82,
+    "postNormalizationFidelity": {
+      "psnr": 50.13,
+      "mae": 0.301
+    }
+  },
+  "resampling": {
+    "scaleFactor": 2,
+    "kernel": "Mitchell-Netravali cubic (B=1/3, C=1/3)",
+    "rationale": "Eliminates thin-line dropout (2px black outlines become 4px bands) without Lanczos ringing halos."
+  },
+  "outputs": {
+    "normalized1x": "public/output/intermediates/01_bg_normalized_1x.png",
+    "supersampled2x": "public/output/intermediates/02_supersampled_2x_mitchell.png",
+    "transparentCutout2x": "public/output/intermediates/03_transparent_cutout_2x.png"
+  }
+}

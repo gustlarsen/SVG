@@ -1,0 +1,6 @@
+{
+  "name": "VectorForge — Precision Raster-to-SVG Studio",
+  "description": "High-fidelity multi-layer spline vectorization of the medieval knight illustration with interactive side-by-side inspection, quantitative PSNR/SSIM verification, reproducible Node.js scripts, and full technical documentation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

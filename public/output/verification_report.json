@@ -1,0 +1,583 @@
+{
+  "generatedAt": "2026-12-14T19:21:41.401Z",
+  "logicalDimensions": {
+    "width": 768,
+    "height": 1376
+  },
+  "internalCoordinateSpace": {
+    "width": 1536,
+    "height": 2752
+  },
+  "deliverables": [
+    {
+      "id": "master",
+      "title": "Master Ultra-Detail SVG",
+      "role": "primary",
+      "file": "public/output/knight_master.svg",
+      "publicUrl": "/output/knight_master.svg",
+      "rawBytes": 8344737,
+      "optimizedBytes": 2048689,
+      "sizeReductionPct": 75.4,
+      "geometry": {
+        "pathCount": 13886,
+        "uniqueColors": 13118,
+        "cubicCurves": 22890,
+        "lineSegments": 218298,
+        "subpaths": 13942,
+        "topColors": [
+          {
+            "hex": "#030202",
+            "pathCount": 9
+          },
+          {
+            "hex": "#030101",
+            "pathCount": 6
+          },
+          {
+            "hex": "#030102",
+            "pathCount": 6
+          },
+          {
+            "hex": "#020103",
+            "pathCount": 6
+          },
+          {
+            "hex": "#050102",
+            "pathCount": 6
+          },
+          {
+            "hex": "#020203",
+            "pathCount": 6
+          },
+          {
+            "hex": "#010103",
+            "pathCount": 6
+          },
+          {
+            "hex": "#020101",
+            "pathCount": 6
+          },
+          {
+            "hex": "#030103",
+            "pathCount": 5
+          },
+          {
+            "hex": "#040202",
+            "pathCount": 5
+          },
+          {
+            "hex": "#030303",
+            "pathCount": 5
+          },
+          {
+            "hex": "#030305",
+            "pathCount": 5
+          },
+          {
+            "hex": "#020201",
+            "pathCount": 5
+          },
+          {
+            "hex": "#010102",
+            "pathCount": 5
+          },
+          {
+            "hex": "#020204",
+            "pathCount": 5
+          },
+          {
+            "hex": "#040203",
+            "pathCount": 4
+          }
+        ]
+      },
+      "fidelity": {
+        "psnrDb": 30.22,
+        "ssim": 0.9625,
+        "mae": 3.61,
+        "rmse": 7.87,
+        "foregroundRmse": 11.45,
+        "backgroundRmse": 2.53,
+        "pixelsWithin8Pct": 84.26,
+        "pixelsWithin16Pct": 93.32,
+        "bootOutlineDriftPx": 105
+      }
+    },
+    {
+      "id": "clean",
+      "title": "Clean Balanced Vector SVG",
+      "role": "secondary",
+      "file": "public/output/knight_clean.svg",
+      "publicUrl": "/output/knight_clean.svg",
+      "rawBytes": 6395464,
+      "optimizedBytes": 1479728,
+      "sizeReductionPct": 76.9,
+      "geometry": {
+        "pathCount": 7783,
+        "uniqueColors": 7496,
+        "cubicCurves": 17650,
+        "lineSegments": 170006,
+        "subpaths": 7824,
+        "topColors": [
+          {
+            "hex": "#030102",
+            "pathCount": 7
+          },
+          {
+            "hex": "#030101",
+            "pathCount": 5
+          },
+          {
+            "hex": "#020206",
+            "pathCount": 5
+          },
+          {
+            "hex": "#020204",
+            "pathCount": 4
+          },
+          {
+            "hex": "#020203",
+            "pathCount": 4
+          },
+          {
+            "hex": "#010102",
+            "pathCount": 4
+          },
+          {
+            "hex": "#2F2D3A",
+            "pathCount": 3
+          },
+          {
+            "hex": "#040203",
+            "pathCount": 3
+          },
+          {
+            "hex": "#020102",
+            "pathCount": 3
+          },
+          {
+            "hex": "#030202",
+            "pathCount": 3
+          },
+          {
+            "hex": "#040303",
+            "pathCount": 3
+          },
+          {
+            "hex": "#31313E",
+            "pathCount": 3
+          },
+          {
+            "hex": "#4D4C55",
+            "pathCount": 3
+          },
+          {
+            "hex": "#010103",
+            "pathCount": 3
+          },
+          {
+            "hex": "#020101",
+            "pathCount": 3
+          },
+          {
+            "hex": "#7A8085",
+            "pathCount": 3
+          }
+        ]
+      },
+      "fidelity": {
+        "psnrDb": 29.57,
+        "ssim": 0.9563,
+        "mae": 3.91,
+        "rmse": 8.47,
+        "foregroundRmse": 12.37,
+        "backgroundRmse": 2.55,
+        "pixelsWithin8Pct": 82.23,
+        "pixelsWithin16Pct": 92.19,
+        "bootOutlineDriftPx": 125
+      }
+    },
+    {
+      "id": "transparent",
+      "title": "Transparent Cutout SVG",
+      "role": "cutout",
+      "file": "public/output/knight_transparent.svg",
+      "publicUrl": "/output/knight_transparent.svg",
+      "rawBytes": 6594740,
+      "optimizedBytes": 1549558,
+      "sizeReductionPct": 76.5,
+      "geometry": {
+        "pathCount": 8010,
+        "uniqueColors": 7673,
+        "cubicCurves": 19256,
+        "lineSegments": 170267,
+        "subpaths": 8064,
+        "topColors": [
+          {
+            "hex": "#030102",
+            "pathCount": 8
+          },
+          {
+            "hex": "#010103",
+            "pathCount": 7
+          },
+          {
+            "hex": "#020201",
+            "pathCount": 6
+          },
+          {
+            "hex": "#040202",
+            "pathCount": 6
+          },
+          {
+            "hex": "#040203",
+            "pathCount": 5
+          },
+          {
+            "hex": "#020102",
+            "pathCount": 5
+          },
+          {
+            "hex": "#020101",
+            "pathCount": 5
+          },
+          {
+            "hex": "#050203",
+            "pathCount": 4
+          },
+          {
+            "hex": "#030201",
+            "pathCount": 4
+          },
+          {
+            "hex": "#030101",
+            "pathCount": 4
+          },
+          {
+            "hex": "#030303",
+            "pathCount": 4
+          },
+          {
+            "hex": "#282828",
+            "pathCount": 4
+          },
+          {
+            "hex": "#000102",
+            "pathCount": 4
+          },
+          {
+            "hex": "#020203",
+            "pathCount": 4
+          },
+          {
+            "hex": "#040406",
+            "pathCount": 3
+          },
+          {
+            "hex": "#030103",
+            "pathCount": 3
+          }
+        ]
+      },
+      "fidelity": {
+        "psnrDb": 29.33,
+        "ssim": 0.952,
+        "mae": 3.79,
+        "rmse": 8.71,
+        "foregroundRmse": 12.35,
+        "backgroundRmse": 3.78,
+        "pixelsWithin8Pct": 82.21,
+        "pixelsWithin16Pct": 92.12,
+        "bootOutlineDriftPx": 180
+      }
+    }
+  ],
+  "benchmarks": [
+    {
+      "id": "baseline_1x_stacked_spline",
+      "title": "Baseline: 1x Native Stacked Spline",
+      "role": "benchmark",
+      "file": "public/output/raw_svg/bench_1x_spline_opt.svg",
+      "publicUrl": "/output/raw_svg/bench_1x_spline_opt.svg",
+      "rawBytes": 3960606,
+      "optimizedBytes": 893577,
+      "sizeReductionPct": 77.4,
+      "geometry": {
+        "pathCount": 7194,
+        "uniqueColors": 6952,
+        "cubicCurves": 8137,
+        "lineSegments": 107642,
+        "subpaths": 7202,
+        "topColors": [
+          {
+            "hex": "#010102",
+            "pathCount": 7
+          },
+          {
+            "hex": "#010103",
+            "pathCount": 5
+          },
+          {
+            "hex": "#030203",
+            "pathCount": 4
+          },
+          {
+            "hex": "#030101",
+            "pathCount": 4
+          },
+          {
+            "hex": "#020204",
+            "pathCount": 4
+          },
+          {
+            "hex": "#25242B",
+            "pathCount": 4
+          },
+          {
+            "hex": "#030205",
+            "pathCount": 3
+          },
+          {
+            "hex": "#040202",
+            "pathCount": 3
+          },
+          {
+            "hex": "#4E4C52",
+            "pathCount": 3
+          },
+          {
+            "hex": "#686B74",
+            "pathCount": 3
+          },
+          {
+            "hex": "#798189",
+            "pathCount": 3
+          },
+          {
+            "hex": "#272634",
+            "pathCount": 3
+          },
+          {
+            "hex": "#010202",
+            "pathCount": 3
+          },
+          {
+            "hex": "#56565E",
+            "pathCount": 3
+          },
+          {
+            "hex": "#020103",
+            "pathCount": 3
+          },
+          {
+            "hex": "#020106",
+            "pathCount": 3
+          }
+        ]
+      },
+      "fidelity": {
+        "psnrDb": 29.24,
+        "ssim": 0.9545,
+        "mae": 4.07,
+        "rmse": 8.8,
+        "foregroundRmse": 12.97,
+        "backgroundRmse": 2.19,
+        "pixelsWithin8Pct": 80.29,
+        "pixelsWithin16Pct": 91.77,
+        "bootOutlineDriftPx": 471
+      }
+    },
+    {
+      "id": "baseline_cutout_mode",
+      "title": "Baseline: 1x Cutout Mode",
+      "role": "benchmark",
+      "file": "public/output/raw_svg/bench_cutout_opt.svg",
+      "publicUrl": "/output/raw_svg/bench_cutout_opt.svg",
+      "rawBytes": 1653886,
+      "optimizedBytes": 387459,
+      "sizeReductionPct": 76.6,
+      "geometry": {
+        "pathCount": 2704,
+        "uniqueColors": 2630,
+        "cubicCurves": 3779,
+        "lineSegments": 45602,
+        "subpaths": 2711,
+        "topColors": [
+          {
+            "hex": "#060305",
+            "pathCount": 8
+          },
+          {
+            "hex": "#050403",
+            "pathCount": 7
+          },
+          {
+            "hex": "#050304",
+            "pathCount": 4
+          },
+          {
+            "hex": "#070404",
+            "pathCount": 4
+          },
+          {
+            "hex": "#231B14",
+            "pathCount": 3
+          },
+          {
+            "hex": "#241C15",
+            "pathCount": 3
+          },
+          {
+            "hex": "#060405",
+            "pathCount": 3
+          },
+          {
+            "hex": "#274988",
+            "pathCount": 3
+          },
+          {
+            "hex": "#070304",
+            "pathCount": 3
+          },
+          {
+            "hex": "#183053",
+            "pathCount": 3
+          },
+          {
+            "hex": "#060103",
+            "pathCount": 3
+          },
+          {
+            "hex": "#0A0806",
+            "pathCount": 2
+          },
+          {
+            "hex": "#040305",
+            "pathCount": 2
+          },
+          {
+            "hex": "#010103",
+            "pathCount": 2
+          },
+          {
+            "hex": "#050507",
+            "pathCount": 2
+          },
+          {
+            "hex": "#040202",
+            "pathCount": 2
+          }
+        ]
+      },
+      "fidelity": {
+        "psnrDb": 27.9,
+        "ssim": 0.9424,
+        "mae": 4.99,
+        "rmse": 10.27,
+        "foregroundRmse": 15.13,
+        "backgroundRmse": 2.55,
+        "pixelsWithin8Pct": 78.04,
+        "pixelsWithin16Pct": 88.83,
+        "bootOutlineDriftPx": 210
+      }
+    },
+    {
+      "id": "baseline_polygon_mode",
+      "title": "Baseline: 1x Polygon Mode",
+      "role": "benchmark",
+      "file": "public/output/raw_svg/bench_polygon_opt.svg",
+      "publicUrl": "/output/raw_svg/bench_polygon_opt.svg",
+      "rawBytes": 1288458,
+      "optimizedBytes": 632901,
+      "sizeReductionPct": 50.9,
+      "geometry": {
+        "pathCount": 7080,
+        "uniqueColors": 6860,
+        "cubicCurves": 0,
+        "lineSegments": 108960,
+        "subpaths": 7128,
+        "topColors": [
+          {
+            "hex": "#0D0D0F",
+            "pathCount": 4
+          },
+          {
+            "hex": "#3B3A45",
+            "pathCount": 4
+          },
+          {
+            "hex": "#3A3A42",
+            "pathCount": 4
+          },
+          {
+            "hex": "#2C231A",
+            "pathCount": 4
+          },
+          {
+            "hex": "#040303",
+            "pathCount": 3
+          },
+          {
+            "hex": "#070607",
+            "pathCount": 3
+          },
+          {
+            "hex": "#060405",
+            "pathCount": 3
+          },
+          {
+            "hex": "#3C3A46",
+            "pathCount": 3
+          },
+          {
+            "hex": "#35333F",
+            "pathCount": 3
+          },
+          {
+            "hex": "#272634",
+            "pathCount": 3
+          },
+          {
+            "hex": "#030102",
+            "pathCount": 3
+          },
+          {
+            "hex": "#010103",
+            "pathCount": 3
+          },
+          {
+            "hex": "#170A04",
+            "pathCount": 3
+          },
+          {
+            "hex": "#4E4B54",
+            "pathCount": 3
+          },
+          {
+            "hex": "#030100",
+            "pathCount": 3
+          },
+          {
+            "hex": "#030201",
+            "pathCount": 3
+          }
+        ]
+      },
+      "fidelity": {
+        "psnrDb": 29.71,
+        "ssim": 0.9596,
+        "mae": 3.89,
+        "rmse": 8.34,
+        "foregroundRmse": 12.28,
+        "backgroundRmse": 2.08,
+        "pixelsWithin8Pct": 81.76,
+        "pixelsWithin16Pct": 91.9,
+        "bootOutlineDriftPx": 115
+      }
+    }
+  ],
+  "qaArtifacts": {
+    "rasterizedMaster": "/output/knight_master_rasterized.png",
+    "diffHeatmap": "/output/knight_master_diff_heatmap.png"
+  }
+}

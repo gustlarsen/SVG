@@ -1,0 +1,159 @@
+{
+  "generatedAt": "2026-12-14T19:18:54.546Z",
+  "source": {
+    "path": "public/assets/aistudio/259708783_1797274844413146_84ccdd5d.jpg",
+    "format": "jpeg",
+    "width": 768,
+    "height": 1376,
+    "channels": 3,
+    "space": "srgb",
+    "fileBytes": 219529,
+    "totalPixels": 1056768,
+    "uniqueRgbColors": 122620
+  },
+  "background": {
+    "detectedHex": "#4C4C4C",
+    "detectedRgb": [
+      76,
+      76,
+      76
+    ],
+    "exactPixelPct": 0.32,
+    "withinJpegNoisePct": 55.44,
+    "jpegNoiseAmplitude": 9
+  },
+  "gridAnalysis": {
+    "conclusion": "Non-integer anti-aliased high-resolution illustration (enrichment ratios ~1.00 across all divisors). Rectangular pixel-grid tracing is unsuitable; smooth spline contour vectorization is required.",
+    "totalHorizontalEdgesSampled": 29963,
+    "periodicity": {
+      "mod_2": {
+        "observedSharePct": 48.42,
+        "expectedUniformPct": 50,
+        "enrichmentRatio": 0.968
+      },
+      "mod_3": {
+        "observedSharePct": 32.77,
+        "expectedUniformPct": 33.33,
+        "enrichmentRatio": 0.983
+      },
+      "mod_4": {
+        "observedSharePct": 23.95,
+        "expectedUniformPct": 25,
+        "enrichmentRatio": 0.958
+      },
+      "mod_5": {
+        "observedSharePct": 19.74,
+        "expectedUniformPct": 20,
+        "enrichmentRatio": 0.987
+      },
+      "mod_6": {
+        "observedSharePct": 15.5,
+        "expectedUniformPct": 16.67,
+        "enrichmentRatio": 0.93
+      },
+      "mod_8": {
+        "observedSharePct": 11.97,
+        "expectedUniformPct": 12.5,
+        "enrichmentRatio": 0.958
+      }
+    }
+  },
+  "paletteSummary": [
+    {
+      "key": "backdrop",
+      "label": "Studio Backdrop",
+      "hex": "#4A4A4A",
+      "rgb": [
+        74,
+        74,
+        74
+      ],
+      "pixels": 585870,
+      "sharePct": 55.44
+    },
+    {
+      "key": "steelArmor",
+      "label": "Steel Plate Armor",
+      "hex": "#5B5B61",
+      "rgb": [
+        91,
+        91,
+        97
+      ],
+      "pixels": 135501,
+      "sharePct": 12.82
+    },
+    {
+      "key": "inkOutline",
+      "label": "Ink Outlines & Deep Shadow",
+      "hex": "#160F0F",
+      "rgb": [
+        22,
+        15,
+        15
+      ],
+      "pixels": 118931,
+      "sharePct": 11.25
+    },
+    {
+      "key": "cloakLeather",
+      "label": "Cloak, Belt & Earth Base",
+      "hex": "#6C583D",
+      "rgb": [
+        108,
+        88,
+        61
+      ],
+      "pixels": 111289,
+      "sharePct": 10.53
+    },
+    {
+      "key": "royalBlue",
+      "label": "Royal Blue Shield & Plume",
+      "hex": "#365389",
+      "rgb": [
+        54,
+        83,
+        137
+      ],
+      "pixels": 44938,
+      "sharePct": 4.25
+    },
+    {
+      "key": "crimsonTabard",
+      "label": "Crimson Plume & Tabard",
+      "hex": "#7C192F",
+      "rgb": [
+        124,
+        25,
+        47
+      ],
+      "pixels": 23536,
+      "sharePct": 2.23
+    },
+    {
+      "key": "heraldicGold",
+      "label": "Heraldic Gold & Trim",
+      "hex": "#D7B571",
+      "rgb": [
+        215,
+        181,
+        113
+      ],
+      "pixels": 22167,
+      "sharePct": 2.1
+    },
+    {
+      "key": "foliageGreen",
+      "label": "Ground Grass & Moss",
+      "hex": "#4B572E",
+      "rgb": [
+        75,
+        87,
+        46
+      ],
+      "pixels": 14536,
+      "sharePct": 1.38
+    }
+  ]
+}
